@@ -160,12 +160,9 @@ Essa configuração restringe os núcleos disponíveis para execução, não rep
 
 Os resultados estão disponíveis no diretório `results/`.
 
-**Arquivos principais:**
+- `resultados_completos.xlsx`: resultados do experimento principal e experimentos complementares.
 
-- `resultados.xlsx`: resultados do experimento principal e da condição complementar com restrição computacional.
-- `resultados_com_100hz.xlsx`: conjunto completo, incluindo os experimentos de 100 Hz.
-
-As planilhas apresentam métricas individuais, resultados consolidados e gráficos.
+A planilha apresenta métricas individuais, resultados consolidados e gráficos.
 
 ### Principais conclusões
 
