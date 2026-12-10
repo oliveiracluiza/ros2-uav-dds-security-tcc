@@ -18,7 +18,7 @@ O estudo compreende **100 voos experimentais**, comparando cenários com e sem s
 - **Curso:** Engenharia de Controle e Automação
 - **Ano:** 2026
 
-📄 ***A potentially unsafe link has been removed***
+📄 **[Acessar o artigo completo (PDF)](docs/TCC_LuizaOliveiraBarbosaChagas.pdf)**
 
 O artigo apresenta a fundamentação teórica, a arquitetura experimental, a metodologia, os resultados e as conclusões da pesquisa.
 
